@@ -1,0 +1,20 @@
+[
+  {
+    "id": "order-7a5ebbd6",
+    "items": [
+      {
+        "product_id": "hoodie-002",
+        "name": "Black Zip Hoodie",
+        "unit_price": 1299,
+        "quantity": 1,
+        "line_total": 1299,
+        "attrs": {
+          "size": "L"
+        }
+      }
+    ],
+    "total": 1299,
+    "currency": "INR",
+    "created_at": "2025-11-30T06:02:48.996268Z"
+  }
+]
